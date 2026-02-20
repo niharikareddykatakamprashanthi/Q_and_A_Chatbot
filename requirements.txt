@@ -1,0 +1,7 @@
+langchain
+openai
+ipykernel
+huggingface_hub
+dotenv
+langchain_community
+streamlit
